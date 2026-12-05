@@ -2,7 +2,7 @@
 
 Independent portfolio research by Eduardo Paris González. A credit-risk workbench built with Python, SQLite and a static web interface. Release 1.0, 1 December 2026. Project development used AI assistance. The public evidence, data transformations, evaluation and assumptions are included so that each conclusion can be checked independently.
 
-[Source register](data/sources.csv) · [Data attribution](NOTICE.md)
+[Open the workbench](https://eduardoparis232-stack.github.io/india-finance-portfolio/credit-risk/) · [Gráficos interactivos](https://eduardoparis232-stack.github.io/india-finance-portfolio/credit-risk/charts.html?tab=modelos) · [Source register](data/sources.csv) · [Data attribution](NOTICE.md)
 
 ## Reproduce the release
 

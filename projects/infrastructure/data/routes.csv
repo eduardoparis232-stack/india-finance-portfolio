@@ -1,0 +1,4 @@
+route_id,organisation,project_id,role,hypothesis,source_id
+sener-colt,Sener,colt-rmz,Engineering capability,Compare Sener's published data-centre design services with unawarded design or commissioning packages. Establish local eligibility and contractor responsibility.,sener
+sice-netc,SICE,ib-tolls,Technology capability,Compare SICE's free-flow tolling systems with the bank's NETC requirements. Validate local references and an eligible Indian integration partner.,sice
+cofides-sify,COFIDES / FIEX,sify-project,Potential financing instrument,"For a separate qualifying Spanish-sponsored local investment, check eligibility, sponsor commitment and instrument terms with COFIDES. The documented lender in the Sify transaction is IFC.",cofides

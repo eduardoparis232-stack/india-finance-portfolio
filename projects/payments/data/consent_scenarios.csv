@@ -1,0 +1,4 @@
+scenario,position,applications,usable_share,minutes_saved,hourly_eur,setup_eur,monthly_cost_eur
+Conservative,1,150,0.35,8,30,4500,450
+Base,2,350,0.55,12,30,4500,450
+Upside,3,600,0.70,15,30,4500,450

@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-12-01",
+  "findex": {
+    "release": "Global Findex Database 2025, World Bank",
+    "country_source_url": "https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "wide_csv": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv",
+    "api_source_id": 28,
+    "api_updated": "2025-10-06",
+    "api_requests": [
+      "https://api.worldbank.org/v2/country/IND;ESP/indicator/account.t.d;account.t.d.1;account.t.d.2;account.t.d.3;account.t.d.4;account.t.d.5;account.t.d.6;account.t.d.7;account.t.d.8;account.t.d.9;account.t.d.10;account.t.d.11;account.t.d.12?source=28&date=2011:2024&format=json&per_page=300",
+      "https://api.worldbank.org/v2/country/IND;ESP/indicator/fin22a.22a1.22g.d;fin22a.22a1.22g.d.1;fin22a.22a1.22g.d.2;fin22a.22a1.22g.d.3;fin22a.22a1.22g.d.4;fin22a.22a1.22g.d.5;fin22a.22a1.22g.d.6;fin22a.22a1.22g.d.7;fin22a.22a1.22g.d.8;fin22a.22a1.22g.d.9;fin22a.22a1.22g.d.10;fin22a.22a1.22g.d.11;fin22a.22a1.22g.d.12?source=28&date=2011:2024&format=json&per_page=300"
+    ],
+    "license": "CC BY 4.0",
+    "license_catalog": "https://datacatalog.worldbank.org/search/dataset/0039935/global-financial-inclusion-global-findex-database",
+    "crosscheck": "The 12 country/indicator total cells for 2011, 2014 and 2017 were independently checked against the visible complete rows of the official country-wide CSV. Differences, if non-zero, were below 1e-10 percentage points. The bulk CSV itself is not archived here."
+  },
+  "kolkata": {
+    "article": "https://doi.org/10.1257/aer.103.6.2196",
+    "source_table": "p. 2212, table 3, columns 1–3, Panels A and B, plus control mean",
+    "package": "https://doi.org/10.3886/E112672V1",
+    "data_file": "https://doi.org/10.3886/E112672V1-91860",
+    "stata_file": "https://www.openicpsr.org/openicpsr/project/112672/version/V1/view?path=/openicpsr/112672/fcr:versions/V1/Publication-Data-and-Do-Files/Table-3--Default.do&type=file",
+    "retrieval": "Published table coefficients, published standard errors and sample metadata manually transcribed; no borrower records fetched. The official ICPSR Download flow requests sign in. Consult the deposit-specific LICENSE.txt before redistributing any of its original files."
+  },
+  "local_sha256": {
+    "findex_api_snapshot.json": "f186fb91db3cef3e3fd0621ce84d0e6f0291031e22eaf73d72706c7d474cdfe3",
+    "findex_ind_esp.csv": "afefc06e72ad2efbfd461c4faa31f731d5ec7e041ed27d443b60f94f4d7132d4",
+    "kolkata_table3.csv": "c20ed996f7e41ee210c434a74f7aa8c51a12ec9d1c09ec9a87302beb6175e956",
+    "kolkata_intervals.csv": "7ac46bd78c5b4b0d48eb749219790427aa57683b223f34aaa59de074791811d3"
+  }
+}

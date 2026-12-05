@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="Explore instant payments in India and Europe, 50 sourced organisations and three commercial pilots for Spanish firms. Independent analysis by Eduardo Paris González.">
+  <title>India–EU Digital Finance Lab · Eduardo Paris González</title>
+  <style>$styles</style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#overview" aria-label="Digital Finance Lab home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>Finance Lab</a>
+      <nav class="views" aria-label="Research sections">
+        <a href="#overview" aria-current="page">Overview</a><a href="#directory">Directory</a><a href="#opportunities">Opportunities</a><a href="#method">Method</a>
+      </nav>
+      <a class="code-link" href="$source_code"><b aria-hidden="true">&lt;/&gt;</b> Code</a>
+    </div>
+  </header>
+  <main id="content" class="wrap" tabindex="-1">
+    <section id="overview" class="view" aria-labelledby="overview-title">
+      <div class="intro"><h1 id="overview-title">India–EU payments</h1>
+        <p>Instant payment trends and commercial opportunities for Spanish firms.</p></div>
+      <article class="panel activity" aria-labelledby="activity-heading">
+        <div class="panel-top"><h2 id="activity-heading">Payment activity</h2>
+          <fieldset class="switch js-only"><legend class="sr-only">Payment network</legend>$rail_controls</fieldset></div>
+        <div class="readout"><div>
+          <p id="chart-annotation" class="annotation">$initial_rail · Monthly transactions</p>
+          <p id="chart-number" class="metric">$latest_number</p>
+          <p id="chart-date" class="metric-date">$latest_date</p></div>
+          <fieldset class="switch measure js-only"><legend class="sr-only">Chart measure</legend>
+            <label><input name="measure" type="radio" value="total" checked><span>Monthly</span></label>
+            <label><input name="measure" type="radio" value="daily"><span>Daily average</span></label></fieldset></div>
+        <div class="plot js-only" id="plot" role="slider" tabindex="0" aria-label="Explore months" aria-valuemin="1" aria-valuemax="1" aria-valuenow="1" aria-valuetext="$latest_date">
+          <canvas aria-hidden="true"></canvas></div>
+        <div class="plot-foot"><p id="chart-scope">$latest_scope</p><p class="js-only" id="quarter-growth"></p></div>
+        <details class="data-drawer"><summary>Figures &amp; sources<i class="expand" aria-hidden="true"></i></summary>$tables</details>
+      </article>
+      <div class="explore">
+        <a href="#directory"><span><strong>Organisation directory</strong><small>$entity_count organisations across India, Spain and the EU</small></span><b>Explore</b></a>
+        <a href="#opportunities"><span><strong>Commercial opportunities</strong><small>$case_count pilot ideas with costs and payback</small></span><b>Explore</b></a>
+      </div>
+    </section>
+    <section id="directory" class="view" aria-labelledby="directory-title">
+      <div class="intro"><h1 id="directory-title">Organisation directory</h1>
+        <p>Find payment providers, institutions and open finance partners by market and role.</p></div>
+      <div class="panel directory"><div class="filters js-only">
+        <label class="search-input"><span>Search</span><input type="search" id="entity-search" placeholder="Name or role" autocomplete="off"></label>
+        <label><span>Market</span><select id="region"><option value="">All markets</option><option>India</option><option>Spain</option><option value="EU">EU (other)</option></select></label>
+        <label><span>Topic</span><select id="theme"><option value="">All topics</option><option>Instant payments</option><option>Open finance</option><option>Cross-border</option></select></label>
+      </div>
+      <p class="count" id="entity-count" role="status">$entity_count organisations</p>
+      <ul class="entities">$entities</ul>
+      <div id="no-results" hidden><strong>No matching organisations</strong><p>Try another name or market.</p><button type="button" id="clear">Clear filters</button></div>
+      <div class="pager js-only"><span id="page-label"></span><div><button type="button" id="previous">Previous</button><button type="button" id="next">Next</button></div></div>
+      </div></section>
+    <section id="opportunities" class="view" aria-labelledby="opportunities-title">
+      <div class="intro"><h1 id="opportunities-title">Commercial opportunities</h1><p>Three pilots for Spanish firms. Each estimate uses illustrative assumptions.</p></div>
+      <div class="panel cases">$cases</div>
+      <p class="footnote">Net value is the monthly operating contribution after recurring costs. Simple payback uses the initial setup cost. Field measurements are pending.</p>
+    </section>
+    <section id="method" class="view" aria-labelledby="method-title">
+      <div class="intro"><h1 id="method-title">Research method</h1><p>Independent public-data research by Eduardo Paris González. Sources checked <time datetime="$checked_on">$checked_display</time>.</p></div>
+      <div class="panel method">
+        <article><h2>What do the figures measure?</h2><p>UPI counts transactions on India’s UPI network. TIPS (EUR) counts euro payments settled on TIPS dedicated cash accounts. Each series tracks a different system. Estimating India–Europe traffic requires separate corridor data.</p>
+        <p>The ECB was targeting the first half of 2027 for the TIPS–UPI pilot as of November 2026. $ecb_link</p></article>
+        <article><h2>How is growth calculated?</h2><p>Divide each quarter’s total transactions by its calendar days, then compare consecutive complete quarters. The monthly snapshot covers $period_start to $period_end.</p>
+          <ul class="quarter-list">$quarter_rows</ul></article>
+        <article><h2>How were organisations selected?</h2><p>The directory samples payment networks, banks, data intermediaries and authorities from first-party sources. Spain is a distinct market filter. An entry records a documented role. Commercial interest and willingness to participate require separate evidence.</p></article>
+        <article><h2>How can I reproduce the results?</h2><p>Python validates the CSV snapshot. SQLite computes volumes, quarter changes and pilot economics. Explore the source or download the full project to rerun the analysis.</p><a class="text-link" href="$source_code">Read the Python and SQL</a></article>
+        <details class="source-drawer"><summary>Source register <span>$source_count references</span><i class="expand" aria-hidden="true"></i></summary><ul>$sources</ul></details>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>Eduardo Paris González</span><span>Independent research · v$release</span></footer>
+  <script type="application/json" id="series-data">$chart_json</script>
+  <script>$script</script>
+</body>
+</html>

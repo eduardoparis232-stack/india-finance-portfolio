@@ -1,0 +1,28 @@
+source_id,organization,title,url,checked_on
+npci_upi,NPCI,UPI monthly product statistics FY 2026–27,https://www.npci.org.in/product/upi/product-statistics?financialYear=2026-27,2026-11-30
+ecb_target,European Central Bank,Traffic settled in the TARGET Services 2026,https://www.ecb.europa.eu/stats/payment_statistics/large_value_payment_systems/html/26_table1.en.html,2026-11-30
+ecb_link,European Central Bank,TIPS cross-border payment initiatives,https://www.ecb.europa.eu/paym/target/tips/crossborder/html/index.en.html,2026-11-30
+ecb_oct,European Central Bank,TIPS cross-border payments status update of 20 October 2026,https://www.ecb.europa.eu/paym/target/target-professional-use-documents-links/tips/shared/pdf/tipsmeetdoc/ecb.tipsmeetdoc261020_Status-cross-border-payments.en.pdf,2026-11-30
+ecb_tips,European Central Bank,What is TIPS?,https://www.ecb.europa.eu/paym/target/tips/html/index.en.html,2026-11-30
+rbi_aggregation,Reserve Bank of India,Master Direction on regulation of Payment Aggregators,https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12896&Mode=0,2026-11-30
+nipl_namibia,NPCI International Payments Limited,Partnership with the Bank of Namibia on the UPI stack,https://www.npci.org.in/PDF/npci/press-releases/2024/NPCI-International-Partners-with-Bank-of-Namibia-for-Deploying-India%E2%80%99s-UPI-Stack-in-Namibia.pdf,2026-11-30
+sahamati_about,Sahamati Foundation,About Sahamati,https://sahamati.org.in/aboutus/,2026-11-30
+rebit_aa,ReBIT,Account Aggregator interoperability API specifications,https://api.rebit.org.in/spec/iopaa,2026-11-30
+epc_inst,European Payments Council,SCT Inst rulebook and implementation guidelines,https://www.europeanpaymentscouncil.eu/what-we-do/epc-payment-schemes/sepa-instant-credit-transfer-sct-inst/sepa-instant-credit-transfer,2026-11-30
+ec_fida,European Commission,Framework for financial data access,https://finance.ec.europa.eu/digital-finance/framework-financial-data-access_en,2026-11-30
+iberpay_instant,Iberpay,Transferencias instantáneas del SNCE,https://www.iberpay.com/es/pagos/productos-del-snce/transferencias-instantaneas/,2026-11-30
+bizum_about,Bizum,About Bizum,https://bizum.com/es/en/about-bizum/,2026-11-30
+ecb_nov,European Central Bank,"ECB interview on the TIPS–UPI pilot, 30 November 2026",https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html,2026-11-30
+sahamati_aa,Sahamati Foundation,Directory of operating account aggregators,https://sahamati.org.in/account-aggregators-in-india/,2026-11-30
+sahamati_certified,Sahamati Foundation,Certified entities in the Account Aggregator ecosystem,https://sahamati.org.in/certified-entities-in-the-account-aggregator-ecosystem/,2026-11-30
+gov_aa,India Department of Financial Services,Account Aggregator Framework and March 2026 adoption snapshot,https://financialservices.gov.in/account-aggregator-framework,2026-11-30
+bizum_banks,Bizum,Banks supporting Bizum in Spain,https://bizum.com/es/actualidad/bancos-compatibles-bizum/,2026-11-30
+rt1_members,EBA CLEARING,RT1 SCT Inst participant list,https://www.ebaclearing.eu/services-instant-payments/rt1-sct-inst/participants/,2026-11-30
+rt1_system,EBA CLEARING,RT1 instant credit transfer system,https://www.ebaclearing.eu/services-instant-payments/rt1/,2026-11-30
+npci_banks,NPCI,"UPI top remitter members, August 2025",https://www.npci.org.in/what-we-do/upi/upi-ecosystem-statistics,2026-11-30
+lyra_france,NIPL and Lyra,UPI acceptance for Eiffel Tower ticket purchases,https://www.lyra.com/in/wp-content/uploads/sites/8/2024/04/UPI-in-France-NIPL-announces-acceptance-of-Unified-Payments-Interface-in-France.pdf,2026-11-30
+berlin_group,The Berlin Group,openFinance API Framework,https://berlin-group.org/standard/open-finance/,2026-11-30
+eba_register,European Banking Authority,Register of payment and electronic money institutions under PSD2,https://eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register,2026-11-30
+tink_legal,Tink,Roles in account information and payment initiation services,https://tink.com/legal/faq/,2026-11-30
+epc_spaa,European Payments Council,SEPA Payment Account Access scheme participant register,https://www.europeanpaymentscouncil.eu/sites/default/files/participants_export/spaa/spaa.pdf?v=1770939003,2026-11-30
+redsys_merchant,Redsys,Merchant integration for virtual point-of-sale payments,https://pagosonline.redsys.es/,2026-11-30

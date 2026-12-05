@@ -1,0 +1,21 @@
+memo_id,parameter,label,unit,downside,base,upside,source_id,basis
+sify,cost_per_mw,Construction cost per MW,INR crore/MW,70,65,60,care_capex,Dated Indian sector benchmark (2024). Facility design and AI fit-out could cost more. The range is a stress assumption.
+sify,rent,Wholesale monthly rent,INR/kW/month,6000,6500,7000,cw_rents,"H1 2025 published 5 MW+ ranges overlap at 6,000–7,000 in Mumbai and Chennai. Site-specific lease terms are undisclosed."
+sify,occupancy,Stabilised occupancy,fraction,0.65,0.8,0.95,,"Assumption. Year-one and year-two utilisation reach 60% and 80% of stabilised occupancy, then 100%."
+sify,cash_margin,Rent retained after operating costs,fraction,0.7,0.8,0.86,,Assumption on the modelled rent. Energy recoveries and energy bills are treated as offsetting. Actual contract terms are needed.
+sify,maintenance,Annual sustaining capex,fraction,0.015,0.0125,0.01,,Share of the unshocked build cost from first operating year.
+sify,life,Evaluation horizon,years,20,20,20,,Fixed analytical horizon and zero residual value. Construction is paid at year zero.
+sify,hurdle,Discount rate,fraction,0.11,0.09,0.075,,Flat-INR analytical hurdle. Obtain project-specific cost of capital and tax treatment for an investment decision.
+sify,import_share,EUR-linked share of initial build cost,fraction,0.25,0.25,0.25,,Illustrative unhedged exposure; actual procurement currency and hedges are undisclosed.
+cms,realisation,Incremental revenue realisation,multiple,0.8,1,1.1,cms_award,Scales management’s expected INR 500 crore. Recognised evenly over the disclosed contract term for modelling.
+cms,margin_multiplier,Segment margin multiplier,multiple,0.8,1,1.15,cms_segments,Applied to audited segment result/revenue as a cash margin proxy. Contract pricing and cash costs are undisclosed.
+cms,setup_per_atm,Incremental setup per endpoint,INR/ATM,75000,55000,40000,,"Illustrative installation, process and onboarding spend for servicing bank-owned ATMs."
+cms,wc_days,Net working capital,days of revenue,60,45,30,,"Cash committed at inception, released in the final year; no inventory or debt schedule is disclosed."
+cms,hurdle,Discount rate,fraction,0.11,0.09,0.08,,Analytical hurdle on INR cash flows under flat pricing.
+cms,import_share,EUR-linked share of initial setup,fraction,0.1,0.1,0.1,,Assumed stress on equipment setup only. Most contract activity is local.
+pacs,coverage_multiplier,Benefiting-site multiplier,multiple,0.85,1,1.15,pacs_progress,"Applied to the dated 54,707 e-PACS milestone and capped at approved societies."
+pacs,benefit_per_unit,Annual gross benefit per active society,INR/society/year,50000,90000,130000,,Hypothesised economic value of saved time and service improvements. No measured programme savings are used.
+pacs,support_per_unit,Additional annual support cost,INR/society/year,22000,15000,10000,,Assumed recurring cost beyond items covered by the initial programme envelope.
+pacs,life,Evaluation horizon,years,8,8,8,,"Full-programme counterfactual: the whole budget at year zero, followed by eight years of service."
+pacs,hurdle,Public appraisal discount rate,fraction,0.07,0.05,0.04,,Illustrative economic appraisal rate in constant INR; public benefits are not cash receipts.
+pacs,import_share,EUR-linked share of programme envelope,fraction,0,0,0,,No documented euro exposure has been entered. The EUR display changes under currency stress.

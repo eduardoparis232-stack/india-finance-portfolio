@@ -1,0 +1,25 @@
+portfolio,band,band_order,obligors,defaults,average_pd,observed_rate,perimeter,period,source_id
+"Retail · secured, non-SME",0–<0.1%,0,307999,115,0.07,0.04,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",0.1–<0.15%,100,124826,73,0.12,0.06,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",0.15–<0.25%,150,175828,142,0.22,0.08,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",0.25–<0.5%,250,444032,511,0.36,0.12,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",0.5–<0.75%,500,540778,947,0.60,0.18,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",0.75–<1.75%,750,231250,1153,1.15,0.50,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",1.75–<2.5%,1750,75022,610,2.04,0.81,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",2.5–<5%,2500,76852,1189,3.37,1.55,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",5–<10%,5000,44271,1055,6.34,2.38,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",10–<20%,10000,22724,1365,13.39,6.01,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",20–<30%,20000,9926,1341,25.34,13.51,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · secured, non-SME",30–<100%,30000,15753,4503,52.76,28.59,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0–<0.1%,0,1707485,845,0.07,0.05,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0.1–<0.15%,100,610549,4682,0.13,0.77,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0.15–<0.25%,150,574267,817,0.20,0.14,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0.25–<0.5%,250,898887,2111,0.38,0.23,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0.5–<0.75%,500,884615,4357,0.60,0.49,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",0.75–<1.75%,750,1409237,10877,1.13,0.77,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",1.75–<2.5%,1750,403665,7976,2.16,1.98,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",2.5–<5%,2500,535014,14157,3.38,2.65,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",5–<10%,5000,550578,22329,6.78,4.06,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",10–<20%,10000,142514,15188,14.48,10.66,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",20–<30%,20000,99144,23279,23.32,23.48,Prudential consolidated group (global),2025-12-31,SAN_CR9
+"Retail · other, non-SME",30–<100%,30000,158469,47828,63.14,30.18,Prudential consolidated group (global),2025-12-31,SAN_CR9

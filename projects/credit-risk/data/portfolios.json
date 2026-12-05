@@ -1,0 +1,88 @@
+[
+  {
+    "key": "india",
+    "label": "India · corporate book",
+    "currency": "INR crore",
+    "symbol": "₹",
+    "budget": 2.4,
+    "limit": 45,
+    "rows": [
+      {
+        "sector": "Agriculture",
+        "drawn": 27,
+        "undrawn": 9,
+        "ccf": 45,
+        "pd": 3,
+        "lgd": 45
+      },
+      {
+        "sector": "Industry",
+        "drawn": 46,
+        "undrawn": 18,
+        "ccf": 50,
+        "pd": 2,
+        "lgd": 42
+      },
+      {
+        "sector": "Services",
+        "drawn": 27,
+        "undrawn": 12,
+        "ccf": 45,
+        "pd": 1.6,
+        "lgd": 36
+      }
+    ]
+  },
+  {
+    "key": "spain",
+    "label": "Spain · SME credit lines",
+    "currency": "EUR million",
+    "symbol": "€",
+    "budget": 0.23,
+    "limit": 45,
+    "rows": [
+      {
+        "sector": "Trade",
+        "drawn": 4,
+        "undrawn": 1.6,
+        "ccf": 50,
+        "pd": 2.5,
+        "lgd": 40
+      },
+      {
+        "sector": "Industry",
+        "drawn": 3.5,
+        "undrawn": 1.3,
+        "ccf": 50,
+        "pd": 1.8,
+        "lgd": 38
+      },
+      {
+        "sector": "Construction",
+        "drawn": 2.5,
+        "undrawn": 0.7,
+        "ccf": 40,
+        "pd": 2.4,
+        "lgd": 48
+      }
+    ]
+  },
+  {
+    "key": "reference",
+    "label": "€10m interview case",
+    "currency": "EUR million",
+    "symbol": "€",
+    "budget": 0.15,
+    "limit": 100,
+    "rows": [
+      {
+        "sector": "Reference book",
+        "drawn": 10,
+        "undrawn": 0,
+        "ccf": 0,
+        "pd": 2,
+        "lgd": 40
+      }
+    ]
+  }
+]

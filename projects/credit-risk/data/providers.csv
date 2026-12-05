@@ -1,0 +1,5 @@
+name,market,role,capability,source_id
+Iberinform,Spain,Commercial information,A 12-month score ranks corporate late-payment risk.,vendor_iberinform
+INBONIS Rating,Spain,Credit rating agency,Issuer credit ratings for SMEs and mid-cap companies.,vendor_inbonis
+CRIF Credit Information Services,India,Credit bureau,PERFORM uses commercial credit-file information to score enterprises.,vendor_crif
+Perfios,India,Financial analytics,Bank Statement Analyser extracts and classifies bank transactions.,vendor_perfios

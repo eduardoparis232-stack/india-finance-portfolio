@@ -1,0 +1,4 @@
+scenario,position,payments_per_month,exception_share,minutes_per_exception,hourly_cost_eur,automation_share,setup_eur,monthly_operating_cost_eur
+Conservative,1,50000,0.006,4,30,0.40,12000,1000
+Base,2,100000,0.010,6,30,0.60,12000,1000
+Upside,3,150000,0.014,8,30,0.75,12000,1000

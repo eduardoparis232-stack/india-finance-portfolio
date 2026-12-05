@@ -1,0 +1,4 @@
+scenario,position,sessions,lift,basket_eur,margin_share,fee_per_incremental_sale_eur,setup_eur,monthly_cost_eur
+Conservative,1,300,0.02,35,0.30,0.15,2400,180
+Base,2,600,0.04,35,0.30,0.15,2400,180
+Upside,3,1000,0.06,35,0.30,0.15,2400,180

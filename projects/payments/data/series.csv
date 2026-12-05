@@ -1,0 +1,3 @@
+series_id,short_label,scope_label,description,source_id,source_locator,reported_unit,unit_multiplier
+upi,UPI,India · UPI network,"Monthly transaction volume reported by NPCI. Its product table excludes transactions debited and credited to the same account.",npci_upi,"Monthly Statistics, FY 2026–27, Volume (In Mn.)",million_transactions,1000000
+tips_eur,TIPS (EUR),Eurosystem · EUR settlement,"Payments settled on TIPS dedicated cash accounts in euros. Coverage is the TIPS service and its EUR accounts.",ecb_target,"Settled volumes (number of EUR payments), TIPS DCA, Total volume",transactions,1

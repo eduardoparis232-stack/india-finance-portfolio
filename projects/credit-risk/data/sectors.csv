@@ -1,0 +1,545 @@
+country,period,sector,perimeter,measure,value,unit,source_id
+Spain,2017-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,598215,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,74339,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,19113,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1696,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,108524,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,9393,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,38834,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,10576,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,431744,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,52674,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,592142,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,68585,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,19894,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1640,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,110682,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,9543,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,36020,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,9947,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,425546,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,47455,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,587628,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,65503,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20023,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1595,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,108971,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,9718,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,35450,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,8508,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,423183,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,45680,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,591615,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,60681,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20330,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1515,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,108533,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,9302,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,34626,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,8350,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,428125,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,41515,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,561735,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,47546,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20199,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1381,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105634,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7752,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,30925,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5787,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,404975,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,32625,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,558653,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,43818,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20621,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1321,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105398,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7277,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28904,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5079,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,403729,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,30140,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,549088,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,40845,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20920,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1333,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,106329,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7179,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28045,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4677,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,393793,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,27656,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,545599,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,37479,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21217,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1320,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105951,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6560,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,29079,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4062,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,389351,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,25537,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,540818,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,36302,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21352,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1323,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,106108,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6338,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28841,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3833,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,384515,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,24808,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,544879,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,33580,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21489,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1264,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,106307,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5949,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28095,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3559,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,388988,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,22808,EUR million,BDE_BE_2020_09
+Spain,2019-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,536750,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,31831,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21633,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1289,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,103986,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5796,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27205,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3416,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,383925,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,21330,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,534773,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28911,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21428,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1291,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,103727,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5603,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26013,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3047,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,383604,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18969,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,539777,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28672,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21488,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1315,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105507,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5515,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26926,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3083,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,385856,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18759,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,584061,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28808,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22150,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1305,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,112632,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5457,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28703,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2821,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,420574,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,19224,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,573624,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28178,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22273,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1279,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,111256,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5434,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,28362,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2690,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,411733,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18774,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,575162,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28648,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22285,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1233,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,110873,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5295,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27895,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2553,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,414107,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,19566,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,569827,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28334,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22484,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1195,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,109527,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5224,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27668,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2517,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,410147,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,19397,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,572050,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,28365,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22520,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1173,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,108090,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5149,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27577,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2514,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,413862,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,19528,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,563085,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,27321,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22686,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1191,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,107391,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5066,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27420,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2381,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,405586,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18682,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,571098,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,27180,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22946,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1189,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,109894,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4858,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27235,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2305,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,411023,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18828,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,561373,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,27101,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,23004,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1188,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,111242,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4673,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27177,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2282,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,399950,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18957,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,568507,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,25900,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,23158,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1155,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,117643,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4381,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26678,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2238,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,401027,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18126,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,567081,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,25135,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,23036,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1158,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,117341,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4378,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,27237,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2189,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,399466,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,17410,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,564626,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,23759,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22572,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1111,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,112491,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4220,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26542,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2142,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,403019,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,16286,EUR million,BDE_BE_2023_03
+Spain,2023-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,554747,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,22913,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,22017,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1113,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,111810,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4112,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26703,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2079,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,394216,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,15608,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,547436,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,22391,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21309,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1129,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,108223,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4098,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,26158,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2073,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,391745,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,15091,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,537930,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,21855,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,21046,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1110,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105860,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3937,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25670,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2000,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,385354,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,14808,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,538996,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,21906,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20864,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1130,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,103394,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4108,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25236,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2060,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,389501,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,14608,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,537489,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,22145,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20781,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1200,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,104337,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4167,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24811,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2125,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,387559,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,14652,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,544223,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,21670,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20718,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1145,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,104238,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4176,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24805,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2079,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,394461,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,14269,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,539957,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,21469,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20494,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1112,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,102771,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4222,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25265,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2045,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,391426,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,14090,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,541126,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,20840,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20352,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1123,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,102164,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4259,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25228,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,2032,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,393382,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,13425,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,544304,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,20392,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20180,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1109,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,104558,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4265,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24582,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1872,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,394982,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,13145,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,553192,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,19488,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20241,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1032,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,105804,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3981,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24889,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1792,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,402258,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,12683,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,549627,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,18830,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20316,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1010,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,103347,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3812,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25060,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1811,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,400903,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,12196,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,556805,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,17919,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20237,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,873,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,102819,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3627,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,25179,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1571,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,408569,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,11848,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,563784,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,17725,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20616,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,875,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,102369,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3662,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24322,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1529,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,416476,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,11658,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,574581,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,All productive activities,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,17651,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,20912,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Agriculture,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,864,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,104352,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Industry,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,3760,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,24347,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Construction,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,1478,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,424968,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Services,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,11549,EUR million,BDE_BE_2026_10
+Spain,2017-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,71487,EUR million,BDE_BE_2020_09
+Spain,2017-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7855,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,73901,EUR million,BDE_BE_2020_09
+Spain,2017-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7568,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,73798,EUR million,BDE_BE_2020_09
+Spain,2017-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,8040,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,75018,EUR million,BDE_BE_2020_09
+Spain,2017-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,7650,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,74379,EUR million,BDE_BE_2020_09
+Spain,2018-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6913,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,75660,EUR million,BDE_BE_2020_09
+Spain,2018-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6743,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,75182,EUR million,BDE_BE_2020_09
+Spain,2018-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6503,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,76128,EUR million,BDE_BE_2020_09
+Spain,2018-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6796,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,77028,EUR million,BDE_BE_2020_09
+Spain,2019-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6880,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,78561,EUR million,BDE_BE_2020_09
+Spain,2019-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6768,EUR million,BDE_BE_2020_09
+Spain,2019-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,76993,EUR million,BDE_BE_2023_03
+Spain,2019-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6504,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,79179,EUR million,BDE_BE_2023_03
+Spain,2019-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6497,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,78723,EUR million,BDE_BE_2023_03
+Spain,2020-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6142,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,87733,EUR million,BDE_BE_2023_03
+Spain,2020-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6150,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,86643,EUR million,BDE_BE_2023_03
+Spain,2020-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,6022,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,86856,EUR million,BDE_BE_2023_03
+Spain,2020-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5970,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,86993,EUR million,BDE_BE_2023_03
+Spain,2021-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5729,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,85861,EUR million,BDE_BE_2023_03
+Spain,2021-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5699,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,84189,EUR million,BDE_BE_2023_03
+Spain,2021-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5428,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,85608,EUR million,BDE_BE_2023_03
+Spain,2021-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5383,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,86964,EUR million,BDE_BE_2023_03
+Spain,2022-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5371,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,88697,EUR million,BDE_BE_2023_03
+Spain,2022-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4946,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,87551,EUR million,BDE_BE_2023_03
+Spain,2022-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5068,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,88764,EUR million,BDE_BE_2023_03
+Spain,2022-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4890,EUR million,BDE_BE_2023_03
+Spain,2023-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,87450,EUR million,BDE_BE_2026_10
+Spain,2023-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4769,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,87404,EUR million,BDE_BE_2026_10
+Spain,2023-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4774,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,84731,EUR million,BDE_BE_2026_10
+Spain,2023-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4725,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,85213,EUR million,BDE_BE_2026_10
+Spain,2023-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4815,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,83292,EUR million,BDE_BE_2026_10
+Spain,2024-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,5045,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,83345,EUR million,BDE_BE_2026_10
+Spain,2024-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4852,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,81007,EUR million,BDE_BE_2026_10
+Spain,2024-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4947,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,81969,EUR million,BDE_BE_2026_10
+Spain,2024-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4690,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,81707,EUR million,BDE_BE_2026_10
+Spain,2025-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4698,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,82051,EUR million,BDE_BE_2026_10
+Spain,2025-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4635,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,80802,EUR million,BDE_BE_2026_10
+Spain,2025-09-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4481,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,83028,EUR million,BDE_BE_2026_10
+Spain,2025-12-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4303,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,79892,EUR million,BDE_BE_2026_10
+Spain,2026-03-31,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4122,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Credit outstanding,81986,EUR million,BDE_BE_2026_10
+Spain,2026-06-30,Trade & repairs,Resident productive activities · credit institutions and specialised lenders,Doubtful credit,4089,EUR million,BDE_BE_2026_10
+India,2020-09-30,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,9.6,%,RBI_FSR_2023_06
+India,2020-09-30,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,13.2,%,RBI_FSR_2023_06
+India,2020-09-30,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,6.8,%,RBI_FSR_2023_06
+India,2020-09-30,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,1.3,%,RBI_FSR_2023_06
+India,2021-03-31,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,9.8,%,RBI_FSR_2023_06
+India,2021-03-31,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,11.9,%,RBI_FSR_2023_06
+India,2021-03-31,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,7.6,%,RBI_FSR_2023_06
+India,2021-03-31,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,1.9,%,RBI_FSR_2023_06
+India,2021-09-30,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,9.6,%,RBI_FSR_2024_06
+India,2021-09-30,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,10.6,%,RBI_FSR_2024_06
+India,2021-09-30,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,6.7,%,RBI_FSR_2024_06
+India,2021-09-30,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,2.0,%,RBI_FSR_2024_06
+India,2022-03-31,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,8.4,%,RBI_FSR_2024_06
+India,2022-03-31,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,8.5,%,RBI_FSR_2024_06
+India,2022-03-31,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,5.9,%,RBI_FSR_2024_06
+India,2022-03-31,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,1.8,%,RBI_FSR_2024_06
+India,2022-09-30,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,9.1,%,RBI_FSR_2024_06
+India,2022-09-30,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,6.1,%,RBI_FSR_2024_06
+India,2022-09-30,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,5.0,%,RBI_FSR_2024_06
+India,2022-09-30,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,1.7,%,RBI_FSR_2024_06
+India,2023-03-31,Agriculture,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,7.0,%,RBI_FSR_2024_06
+India,2023-03-31,Industry,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,4.9,%,RBI_FSR_2024_06
+India,2023-03-31,Services,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,4.5,%,RBI_FSR_2024_06
+India,2023-03-31,Personal loans,"Domestic commercial banks · public, private and foreign",Reported NPL ratio,1.4,%,RBI_FSR_2024_06
+India,2023-09-30,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,7.0,%,RBI_FSR_2025_06
+India,2023-09-30,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,5.2,%,RBI_FSR_2025_06
+India,2023-09-30,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,3.4,%,RBI_FSR_2025_06
+India,2023-09-30,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.3,%,RBI_FSR_2025_06
+India,2024-03-31,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,6.2,%,RBI_FSR_2025_06
+India,2024-03-31,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,3.4,%,RBI_FSR_2025_06
+India,2024-03-31,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,3.0,%,RBI_FSR_2025_06
+India,2024-03-31,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.2,%,RBI_FSR_2025_06
+India,2024-09-30,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,6.2,%,RBI_FSR_2025_06
+India,2024-09-30,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.9,%,RBI_FSR_2025_06
+India,2024-09-30,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.6,%,RBI_FSR_2025_06
+India,2024-09-30,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.2,%,RBI_FSR_2025_06
+India,2025-03-31,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,6.0,%,RBI_FSR_2025_06
+India,2025-03-31,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.3,%,RBI_FSR_2025_06
+India,2025-03-31,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.3,%,RBI_FSR_2025_06
+India,2025-03-31,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.2,%,RBI_FSR_2025_06
+India,2025-09-30,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,5.6,%,RBI_FSR_2025_12
+India,2025-09-30,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.1,%,RBI_FSR_2025_12
+India,2025-09-30,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,2.0,%,RBI_FSR_2025_12
+India,2025-09-30,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.3,%,RBI_FSR_2025_12
+India,2026-03-31,Agriculture,Domestic commercial banks · including small finance banks,Reported NPL ratio,5.1,%,RBI_FSR_2026_06
+India,2026-03-31,Industry,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.9,%,RBI_FSR_2026_06
+India,2026-03-31,Services,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.7,%,RBI_FSR_2026_06
+India,2026-03-31,Personal loans,Domestic commercial banks · including small finance banks,Reported NPL ratio,1.2,%,RBI_FSR_2026_06
+India,2025-03-21,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2287060,INR crore,RBI_BUL_2026_03
+India,2025-03-21,Industry,Selected reporting banks · SIBC,Credit outstanding,3985660,INR crore,RBI_BUL_2026_03
+India,2025-03-21,Services,Selected reporting banks · SIBC,Credit outstanding,5093565,INR crore,RBI_BUL_2026_03
+India,2025-03-21,Personal loans,Selected reporting banks · SIBC,Credit outstanding,5971696,INR crore,RBI_BUL_2026_03
+India,2025-12-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2509200,INR crore,RBI_BUL_2026_03
+India,2025-12-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4390876,INR crore,RBI_BUL_2026_03
+India,2025-12-31,Services,Selected reporting banks · SIBC,Credit outstanding,5661328,INR crore,RBI_BUL_2026_03
+India,2025-12-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,6664044,INR crore,RBI_BUL_2026_03
+India,2026-01-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2509789,INR crore,RBI_BUL_2026_03
+India,2026-01-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4388308,INR crore,RBI_BUL_2026_03
+India,2026-01-31,Services,Selected reporting banks · SIBC,Credit outstanding,5722969,INR crore,RBI_BUL_2026_03
+India,2026-01-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,6723042,INR crore,RBI_BUL_2026_03
+India,2026-02-28,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2543477,INR crore,RBI_BUL_2026_05
+India,2026-02-28,Industry,Selected reporting banks · SIBC,Credit outstanding,4447192,INR crore,RBI_BUL_2026_05
+India,2026-02-28,Services,Selected reporting banks · SIBC,Credit outstanding,5807798,INR crore,RBI_BUL_2026_05
+India,2026-02-28,Personal loans,Selected reporting banks · SIBC,Credit outstanding,6796850,INR crore,RBI_BUL_2026_05
+India,2026-03-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2644250,INR crore,RBI_BUL_2026_10
+India,2026-03-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4584304,INR crore,RBI_BUL_2026_10
+India,2026-03-31,Services,Selected reporting banks · SIBC,Credit outstanding,6061400,INR crore,RBI_BUL_2026_10
+India,2026-03-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,6939750,INR crore,RBI_BUL_2026_10
+India,2026-04-30,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2626040,INR crore,RBI_BUL_2026_07
+India,2026-04-30,Industry,Selected reporting banks · SIBC,Credit outstanding,4537732,INR crore,RBI_BUL_2026_07
+India,2026-04-30,Services,Selected reporting banks · SIBC,Credit outstanding,5954519,INR crore,RBI_BUL_2026_07
+India,2026-04-30,Personal loans,Selected reporting banks · SIBC,Credit outstanding,6960422,INR crore,RBI_BUL_2026_07
+India,2026-05-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2641484,INR crore,RBI_BUL_2026_07
+India,2026-05-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4623904,INR crore,RBI_BUL_2026_07
+India,2026-05-31,Services,Selected reporting banks · SIBC,Credit outstanding,6045176,INR crore,RBI_BUL_2026_07
+India,2026-05-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,7015041,INR crore,RBI_BUL_2026_07
+India,2026-06-30,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2693967,INR crore,RBI_BUL_2026_09
+India,2026-06-30,Industry,Selected reporting banks · SIBC,Credit outstanding,4771513,INR crore,RBI_BUL_2026_09
+India,2026-06-30,Services,Selected reporting banks · SIBC,Credit outstanding,6153050,INR crore,RBI_BUL_2026_09
+India,2026-06-30,Personal loans,Selected reporting banks · SIBC,Credit outstanding,7113586,INR crore,RBI_BUL_2026_09
+India,2026-07-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2706652,INR crore,RBI_BUL_2026_10
+India,2026-07-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4800777,INR crore,RBI_BUL_2026_10
+India,2026-07-31,Services,Selected reporting banks · SIBC,Credit outstanding,6196921,INR crore,RBI_BUL_2026_10
+India,2026-07-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,7183335,INR crore,RBI_BUL_2026_10
+India,2026-08-31,Agriculture,Selected reporting banks · SIBC,Credit outstanding,2725109,INR crore,RBI_BUL_2026_10
+India,2026-08-31,Industry,Selected reporting banks · SIBC,Credit outstanding,4795352,INR crore,RBI_BUL_2026_10
+India,2026-08-31,Services,Selected reporting banks · SIBC,Credit outstanding,6297792,INR crore,RBI_BUL_2026_10
+India,2026-08-31,Personal loans,Selected reporting banks · SIBC,Credit outstanding,7287218,INR crore,RBI_BUL_2026_10

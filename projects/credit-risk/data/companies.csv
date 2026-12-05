@@ -1,0 +1,79 @@
+issuer,country,period,measure,value,unit,perimeter,source_id
+CreditAccess Grameen,India,2023-03-31,Gross NPA ratio,1.21,%,Issuer-reported consolidated portfolio,cag_20230331
+CreditAccess Grameen,India,2023-03-31,Portfolio at risk >90 days,0.96,%,Issuer-reported consolidated portfolio,cag_20230331
+CreditAccess Grameen,India,2023-03-31,GLP,21031,INR crore,Issuer-reported consolidated portfolio,cag_20230331
+CreditAccess Grameen,India,2023-03-31,Quarterly disbursements,7171,INR crore,Issuer-reported consolidated portfolio,cag_20230331
+CreditAccess Grameen,India,2023-06-30,Gross NPA ratio,0.89,%,Issuer-reported consolidated portfolio,cag_20230630
+CreditAccess Grameen,India,2023-06-30,Portfolio at risk >90 days,0.70,%,Issuer-reported consolidated portfolio,cag_20230630
+CreditAccess Grameen,India,2023-06-30,GLP,21814,INR crore,Issuer-reported consolidated portfolio,cag_20230630
+CreditAccess Grameen,India,2023-06-30,Quarterly disbursements,4771,INR crore,Issuer-reported consolidated portfolio,cag_20230630
+CreditAccess Grameen,India,2023-09-30,Gross NPA ratio,0.77,%,Issuer-reported consolidated portfolio,cag_20230930
+CreditAccess Grameen,India,2023-09-30,Portfolio at risk >90 days,0.60,%,Issuer-reported consolidated portfolio,cag_20230930
+CreditAccess Grameen,India,2023-09-30,GLP,22488,INR crore,Issuer-reported consolidated portfolio,cag_20230930
+CreditAccess Grameen,India,2023-09-30,Quarterly disbursements,4966,INR crore,Issuer-reported consolidated portfolio,cag_20230930
+CreditAccess Grameen,India,2023-12-31,Gross NPA ratio,0.97,%,Issuer-reported consolidated portfolio,cag_20231231
+CreditAccess Grameen,India,2023-12-31,Portfolio at risk >90 days,0.75,%,Issuer-reported consolidated portfolio,cag_20231231
+CreditAccess Grameen,India,2023-12-31,GLP,23382,INR crore,Issuer-reported consolidated portfolio,cag_20231231
+CreditAccess Grameen,India,2023-12-31,Quarterly disbursements,5344,INR crore,Issuer-reported consolidated portfolio,cag_20231231
+CreditAccess Grameen,India,2024-03-31,Gross NPA ratio,1.18,%,Issuer-reported consolidated portfolio,cag_20240331
+CreditAccess Grameen,India,2024-03-31,Portfolio at risk >90 days,0.94,%,Issuer-reported consolidated portfolio,cag_20240331
+CreditAccess Grameen,India,2024-03-31,GLP,26714,INR crore,Issuer-reported consolidated portfolio,cag_20240331
+CreditAccess Grameen,India,2024-03-31,Quarterly disbursements,8053,INR crore,Issuer-reported consolidated portfolio,cag_20240331
+CreditAccess Grameen,India,2024-06-30,Gross NPA ratio,1.46,%,Issuer-reported consolidated portfolio,cag_20240630
+CreditAccess Grameen,India,2024-06-30,Portfolio at risk >90 days,1.13,%,Issuer-reported consolidated portfolio,cag_20240630
+CreditAccess Grameen,India,2024-06-30,GLP,26304,INR crore,Issuer-reported consolidated portfolio,cag_20240630
+CreditAccess Grameen,India,2024-06-30,Quarterly disbursements,4476,INR crore,Issuer-reported consolidated portfolio,cag_20240630
+CreditAccess Grameen,India,2024-09-30,Gross NPA ratio,2.44,%,Issuer-reported consolidated portfolio,cag_20240930
+CreditAccess Grameen,India,2024-09-30,Portfolio at risk >90 days,1.74,%,Issuer-reported consolidated portfolio,cag_20240930
+CreditAccess Grameen,India,2024-09-30,GLP,25133,INR crore,Issuer-reported consolidated portfolio,cag_20240930
+CreditAccess Grameen,India,2024-09-30,Quarterly disbursements,4004,INR crore,Issuer-reported consolidated portfolio,cag_20240930
+CreditAccess Grameen,India,2024-12-31,Gross NPA ratio,3.99,%,Issuer-reported consolidated portfolio,cag_20241231
+CreditAccess Grameen,India,2024-12-31,Portfolio at risk >90 days,2.64,%,Issuer-reported consolidated portfolio,cag_20241231
+CreditAccess Grameen,India,2024-12-31,GLP,24810,INR crore,Issuer-reported consolidated portfolio,cag_20241231
+CreditAccess Grameen,India,2024-12-31,Quarterly disbursements,5085,INR crore,Issuer-reported consolidated portfolio,cag_20241231
+CreditAccess Grameen,India,2025-03-31,Gross NPA ratio,4.76,%,Issuer-reported consolidated portfolio,cag_20250331
+CreditAccess Grameen,India,2025-03-31,Portfolio at risk >90 days,3.28,%,Issuer-reported consolidated portfolio,cag_20250331
+CreditAccess Grameen,India,2025-03-31,GLP,25948,INR crore,Issuer-reported consolidated portfolio,cag_20250331
+CreditAccess Grameen,India,2025-03-31,Quarterly disbursements,6472,INR crore,Issuer-reported consolidated portfolio,cag_20250331
+CreditAccess Grameen,India,2025-06-30,Gross NPA ratio,4.70,%,Issuer-reported consolidated portfolio,cag_20250630
+CreditAccess Grameen,India,2025-06-30,Portfolio at risk >90 days,3.29,%,Issuer-reported consolidated portfolio,cag_20250630
+CreditAccess Grameen,India,2025-06-30,GLP,26055,INR crore,Issuer-reported consolidated portfolio,cag_20250630
+CreditAccess Grameen,India,2025-06-30,Quarterly disbursements,5458,INR crore,Issuer-reported consolidated portfolio,cag_20250630
+CreditAccess Grameen,India,2025-09-30,Gross NPA ratio,3.65,%,Issuer-reported consolidated portfolio,cag_20250930
+CreditAccess Grameen,India,2025-09-30,Portfolio at risk >90 days,2.50,%,Issuer-reported consolidated portfolio,cag_20250930
+CreditAccess Grameen,India,2025-09-30,GLP,25904,INR crore,Issuer-reported consolidated portfolio,cag_20250930
+CreditAccess Grameen,India,2025-09-30,Quarterly disbursements,5322,INR crore,Issuer-reported consolidated portfolio,cag_20250930
+CreditAccess Grameen,India,2025-12-31,Gross NPA ratio,4.04,%,Issuer-reported consolidated portfolio,cag_20251231
+CreditAccess Grameen,India,2025-12-31,Portfolio at risk >90 days,2.94,%,Issuer-reported consolidated portfolio,cag_20251231
+CreditAccess Grameen,India,2025-12-31,GLP,26566,INR crore,Issuer-reported consolidated portfolio,cag_20251231
+CreditAccess Grameen,India,2025-12-31,Quarterly disbursements,5767,INR crore,Issuer-reported consolidated portfolio,cag_20251231
+CreditAccess Grameen,India,2026-03-31,Gross NPA ratio,3.17,%,Issuer-reported consolidated portfolio,cag_20260331
+CreditAccess Grameen,India,2026-03-31,Portfolio at risk >90 days,2.28,%,Issuer-reported consolidated portfolio,cag_20260331
+CreditAccess Grameen,India,2026-03-31,AUM,29590,INR crore,Issuer-reported consolidated portfolio,cag_20260331
+CreditAccess Grameen,India,2026-03-31,Quarterly disbursements,8313,INR crore,Issuer-reported consolidated portfolio,cag_20260331
+CreditAccess Grameen,India,2026-06-30,Gross NPA ratio,2.18,%,Issuer-reported consolidated portfolio,cag_20260630
+CreditAccess Grameen,India,2026-06-30,Portfolio at risk >90 days,1.46,%,Issuer-reported consolidated portfolio,cag_20260630
+CreditAccess Grameen,India,2026-06-30,AUM,30319,INR crore,Issuer-reported consolidated portfolio,cag_20260630
+CreditAccess Grameen,India,2026-06-30,Quarterly disbursements,6107,INR crore,Issuer-reported consolidated portfolio,cag_20260630
+CreditAccess Grameen,India,2026-09-30,Gross NPA ratio,1.79,%,Issuer-reported consolidated portfolio,cag_20260930
+CreditAccess Grameen,India,2026-09-30,Portfolio at risk >90 days,1.11,%,Issuer-reported consolidated portfolio,cag_20260930
+CreditAccess Grameen,India,2026-09-30,AUM,30946,INR crore,Issuer-reported consolidated portfolio,cag_20260930
+CreditAccess Grameen,India,2026-09-30,Quarterly disbursements,6355,INR crore,Issuer-reported consolidated portfolio,cag_20260930
+HDFC Bank,India,2024-03-31,Gross NPA ratio,1.24,%,Bank standalone including overseas branches,hdfc2024r
+HDFC Bank,India,2024-03-31,Gross NPA balance,31173.32,INR crore,Bank standalone including overseas branches,hdfc2024a
+HDFC Bank,India,2024-03-31,Gross advances,2507944.28,INR crore,Bank standalone including overseas branches,hdfc2024a
+HDFC Bank,India,2025-03-31,Gross NPA ratio,1.33,%,Bank standalone including overseas branches,hdfc2025r
+HDFC Bank,India,2025-03-31,Gross NPA balance,35222.64,INR crore,Bank standalone including overseas branches,hdfc2025a
+HDFC Bank,India,2025-03-31,Gross advances,2643510.83,INR crore,Bank standalone including overseas branches,hdfc2025a
+HDFC Bank,India,2026-03-31,Gross NPA ratio,1.15,%,Bank standalone including overseas branches,hdfc2026r
+HDFC Bank,India,2026-03-31,Gross NPA balance,34061.19,INR crore,Bank standalone including overseas branches,hdfc2026a
+HDFC Bank,India,2026-03-31,Gross advances,2960000,INR crore,Bank standalone including overseas branches,hdfc2026a
+ICICI Bank,India,2024-03-31,Gross NPA ratio,2.26,%,Bank standalone including overseas branches,icici2024r
+ICICI Bank,India,2024-03-31,Gross NPA balance,27313.87,INR crore,Bank standalone including overseas branches,icici2024a
+ICICI Bank,India,2024-03-31,Gross advances,1206487.31,INR crore,Bank standalone including overseas branches,icici2024a
+ICICI Bank,India,2025-03-31,Gross NPA ratio,1.73,%,Bank standalone including overseas branches,icici2025r
+ICICI Bank,India,2025-03-31,Gross NPA balance,23523.1,INR crore,Bank standalone including overseas branches,icici2025a
+ICICI Bank,India,2025-03-31,Gross advances,1359789.89,INR crore,Bank standalone including overseas branches,icici2025a
+ICICI Bank,India,2026-03-31,Gross NPA ratio,1.44,%,Bank standalone including overseas branches,icici2026r
+ICICI Bank,India,2026-03-31,Gross NPA balance,22578.56,INR crore,Bank standalone including overseas branches,icici2026a
+ICICI Bank,India,2026-03-31,Gross advances,1571076.79,INR crore,Bank standalone including overseas branches,icici2026a

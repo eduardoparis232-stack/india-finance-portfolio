@@ -1,0 +1,7 @@
+panel,weeks_after_final_due,control_mean,control_mean_cluster_se,itt_difference,itt_cluster_se,n_clients,n_loan_groups,n_control_groups,n_grace_groups
+stratum_fe,8,0.0424,0.0142,0.0901,0.0349,845,169,85,84
+stratum_fe,24,0.0212,0.0101,0.0696,0.0280,845,169,85,84
+stratum_fe,52,0.0165,0.00899,0.0614,0.0251,845,169,85,84
+stratum_fe_plus_controls,8,0.0424,0.0142,0.0845,0.0333,845,169,85,84
+stratum_fe_plus_controls,24,0.0212,0.0101,0.0642,0.0262,845,169,85,84
+stratum_fe_plus_controls,52,0.0165,0.00899,0.0609,0.0249,845,169,85,84

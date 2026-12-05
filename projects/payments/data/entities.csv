@@ -1,0 +1,51 @@
+entity_id,name,region,theme,role,evidence,source_id
+npci,National Payments Corporation of India,India,Instant payments,Payment system operator,Operates UPI and publishes monthly network volumes.,npci_upi
+rbi,Reserve Bank of India,India,Cross-border,Central bank and regulator,Publishes directions for payment aggregators including cross-border activity.,rbi_aggregation
+nipl,NPCI International Payments Limited,India,Cross-border,International payments organisation,NPCI's international arm announced a UPI-stack project with the Bank of Namibia.,nipl_namibia
+sahamati,Sahamati Foundation,India,Open finance,Industry alliance,Promotes the Indian Account Aggregator ecosystem.,sahamati_about
+rebit,Reserve Bank Information Technology,India,Open finance,Technical standards publisher,Publishes API specifications for Account Aggregator interoperability.,rebit_aa
+ecb,European Central Bank,EU,Instant payments,Central bank and infrastructure publisher,Publishes the design and operating scope of the Eurosystem's TIPS service.,ecb_tips
+epc,European Payments Council,EU,Instant payments,Payment scheme administrator,Publishes the SEPA Instant Credit Transfer rulebook and implementation guidance.,epc_inst
+ec,European Commission,EU,Open finance,European policy institution,Published the policy dossier for a financial data access framework.,ec_fida
+iberpay,Iberpay,Spain,Instant payments,Payment system operator,Documents Spanish instant transfers through the SNCE and connectivity to TIPS.,iberpay_instant
+bizum,Bizum,Spain,Instant payments,Payment service,Documents its bank-linked instant mobile payments service.,bizum_about
+santander,Banco Santander,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+bbva,BBVA,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+caixabank,CaixaBank,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+sabadell,Banco Sabadell,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+bankinter,Bankinter,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+unicaja,Unicaja Banco,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+ibercaja,Ibercaja,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+abanca,ABANCA,Spain,Instant payments,Retail payments bank,Bizum identifies the bank in its Spanish distribution network.,bizum_banks
+cecabank,Cecabank,Spain,Instant payments,Wholesale bank,EBA CLEARING lists Cecabank among RT1 SCT Inst participants.,rt1_members
+setu,Agya Technologies (Setu AA),India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+cams,CAMSFinServ,India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+finvu,Cookiejar Technologies (Finvu),India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+crif,CRIF Connect,India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+cygnet,Cygnet Account Aggregation,India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+onemoney,FinSec AA Solutions (OneMoney),India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+protean,Protean Account Aggregator,India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+anumati,Perfios Account Aggregation Services (Anumati),India,Open finance,Account aggregator,Sahamati includes this provider in its directory of operating account aggregators.,sahamati_aa
+sbi,State Bank of India,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+hdfc,HDFC Bank,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+bob,Bank of Baroda,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+union,Union Bank of India,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+pnb,Punjab National Bank,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+canara,Canara Bank,India,Instant payments,UPI remitter bank,Appears in NPCI’s August 2025 UPI remitter-bank table.,npci_banks
+dfs,Department of Financial Services,India,Open finance,Public policy institution,Publishes a framework overview and adoption figures for consent-based financial data sharing.,gov_aa
+lyra,Lyra,EU,Cross-border,French payment provider,Announced UPI ticket acceptance at the Eiffel Tower with NIPL.,lyra_france
+abn,ABN AMRO Bank,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+belfius,Belfius Bank,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+deutsche,Deutsche Bank AG,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+kbc,KBC Bank,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+n26,N26 Bank SE,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+revolut,Revolut Bank UAB,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+klarna,Klarna Bank AB,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+bunq,bunq,EU,Instant payments,RT1 participant,Appears on EBA CLEARING’s direct RT1 SCT Inst participant list.,rt1_members
+ebaclear,EBA CLEARING,EU,Instant payments,Payment infrastructure operator,Operates RT1 for pan-European instant credit transfers.,rt1_system
+berlin,The Berlin Group,EU,Open finance,Standards initiative,Publishes the openFinance API framework for account-based services.,berlin_group
+eba,European Banking Authority,EU,Open finance,EU supervisory authority,Maintains the PSD2 register for payment and electronic money institutions.,eba_register
+tink,Tink,EU,Open finance,Open banking provider,Documents how its licensed entities deliver account information and payment initiation.,tink_legal
+token,Token GmbH,EU,Open finance,Scheme participant,The European Payments Council records it as an SPAA asset broker.,epc_spaa
+rxil,Receivables Exchange of India (RXIL),India,Open finance,Invoice discounting platform,Sahamati lists RXIL as a certified TReDS platform in its ecosystem.,sahamati_certified
+redsys,Redsys,Spain,Instant payments,Merchant payment processor,"Publishes merchant integration guides for its virtual point-of-sale service, including Bizum.",redsys_merchant

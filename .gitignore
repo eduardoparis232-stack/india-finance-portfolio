@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.build/
+public/
+projects/*/dist/
+projects/*/docs/*
+!projects/payments/docs/.nojekyll

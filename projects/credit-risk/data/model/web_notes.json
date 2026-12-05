@@ -1,0 +1,3 @@
+{
+  "modelNotes": "Ten borrowing-history features cover the credit limit, repayment status, balances, utilisation and payments. The logistic model uses L2 regularisation. Boosting fits 120 shallow one-split trees to logistic loss. An independent calibration partition fits a sigmoid. The stratified split is 60% training, 10% calibration, 15% policy validation and 15% final test. Sex and age are reserved for auditing. All rows come from one historical outcome window."
+}

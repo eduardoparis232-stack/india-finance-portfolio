@@ -1,0 +1,2 @@
+# Optional dependency for model/train.py. The release builder and SQL analysis use Python's standard library.
+numpy>=2.0,<3

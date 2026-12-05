@@ -1,0 +1,35 @@
+project_id,organisation,role,source_id
+bob-upi,Bank of Baroda,Procurement authority,bob_upi
+bob-dc,Bank of Baroda,Procurement authority,bob_dc
+bob-db,Bank of Baroda,Procurement authority,bob_db
+bob-compute,Bank of Baroda,Procurement authority,bob_x86
+bob-network,Bank of Baroda,Procurement authority,bob_branch
+sbi-treasury,State Bank of India,Procurement authority,sbi_list
+sbi-loans,State Bank of India,Procurement authority,sbi_list
+canara-gateway,Canara Bank,Procurement authority,canara_fi
+canara-agents,Canara Bank,Procurement authority,canara_bc
+central-cards,Central Bank of India,Procurement authority,central_cards
+bom-cards,Bank of Maharashtra,Procurement authority,bom_cards
+ib-tolls,Indian Bank,Procurement authority,ib_netc
+ippb-devices,India Post Payments Bank,Procurement authority,ippb_devices
+uco-fx,UCO Bank,Procurement authority,uco_fx
+nse-colo,National Stock Exchange of India,Operator,nse_call
+colt-rmz,Colt Data Centre Services,Developer,colt_build
+urban-cbs,NUCFDC,Platform operator,ucb
+rural-cbs,NABARD,Programme institution,coops_oct
+bima-exchange,Bima Sugam India Federation,Customer,bima
+tips-upi,European Central Bank,Payment system authority,ecb_upi
+sify-project,Sify Infinit Spaces Limited,Borrower,ifc_sify
+cms-project,State Bank of India,Customer,cms_award
+pacs-project,"Ministry of Cooperation, India",Programme sponsor,pacs_budget
+colt-rmz,RMZ,Joint developer,colt_build
+bima-exchange,Protean eGov Technologies,Awarded provider,bima
+sify-project,International Finance Corporation,Announced lender,ifc_sify
+cms-project,CMS Info Systems,Awarded provider,cms_award
+pacs-project,NABARD,Implementing agency,pacs_progress
+bom-cards,Bank of Maharashtra,Issuer of volume clarification,bom_clar
+bob-upi,Bank of Baroda,Publishes tender amendments,bob_list
+bob-dc,Bank of Baroda,Publishes tender amendments,bob_list
+bob-db,Bank of Baroda,Publishes tender amendments,bob_list
+bob-compute,Bank of Baroda,Publishes tender amendments,bob_list
+bob-network,Bank of Baroda,Publishes tender amendments,bob_list

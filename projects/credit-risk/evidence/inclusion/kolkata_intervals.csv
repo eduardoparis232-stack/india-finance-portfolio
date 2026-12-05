@@ -1,0 +1,7 @@
+panel,weeks_after_final_due,itt_pp,se_cluster_pp,lower95_pp,upper95_pp
+stratum_fe,8,9.0100,3.4900,2.1697,15.8503
+stratum_fe,24,6.9600,2.8000,1.4721,12.4479
+stratum_fe,52,6.1400,2.5100,1.2205,11.0595
+stratum_fe_plus_controls,8,8.4500,3.3300,1.9233,14.9767
+stratum_fe_plus_controls,24,6.4200,2.6200,1.2849,11.5551
+stratum_fe_plus_controls,52,6.0900,2.4900,1.2097,10.9703

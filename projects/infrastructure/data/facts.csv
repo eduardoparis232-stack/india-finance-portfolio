@@ -1,0 +1,14 @@
+fact_id,memo_id,label,value,unit,period,source_id,locator
+fx_inr_eur,,Reference exchange rate,101.904,INR/EUR,27 Nov 2026,ecb_fx,"Dated ECB bulletin, EUR 1 buys INR 101.9040."
+sify_mw,sify,Combined planned capacity,103,MW,18 Jun 2026,ifc_sify,Two financed locations combined. Capacity announced for development.
+sify_loan,sify,IFC own-account loan,675,INR crore,18 Jun 2026,ifc_sify,Direct loan amount. Financing and model CAPEX are separate quantities.
+cms_headline,cms,Headline gross contract value,1000,INR crore,7 Jan 2026,cms_award,Issuer estimate over the ten-year award.
+cms_years,cms,Contract duration,10,years,7 Jan 2026,cms_award,"Issuer announcement, p. 2."
+cms_atms,cms,Approximate SBI-owned ATMs,5000,ATMs,7 Jan 2026,cms_award,Approximate nationwide footprint.
+cms_incremental,cms,Expected incremental receipts,500,INR crore,7 Jan 2026,cms_award,Management estimate of additional revenue over the contract term.
+cms_segment_revenue,cms,Cash management segment revenue,15965.18,INR million,FY ending 31 Mar 2026,cms_segments,"Audited full-year cash management revenue, in INR million."
+cms_segment_result,cms,Cash management segment result,3012.14,INR million,FY ending 31 Mar 2026,cms_segments,"Audited full-year cash management segment result, in INR million."
+pacs_budget,pacs,Revised programme budget,2925.39,INR crore,29 Jul 2026,pacs_budget,Total approved programme outlay.
+pacs_approved,pacs,Approved societies,79630,societies,29 Jul 2026,pacs_budget,Expanded programme target.
+pacs_onboarded,pacs,Societies onboarded on ERP,63686,societies,15 Jul 2026,pacs_progress,Onboarded on the national software.
+pacs_live,pacs,Societies declared e-PACS,54707,societies,15 Jul 2026,pacs_progress,Narrower operational milestone. Used as the base benefit denominator.
